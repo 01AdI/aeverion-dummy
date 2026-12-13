@@ -12,10 +12,12 @@ export function currentOf(pathname: string | null): string | null {
   return p;
 }
 
+/** Brand logo. Two transparent PNGs: light for dark backgrounds, dark for light ones. CSS shows the right one. */
 export const Logo = () => (
-  <svg viewBox="0 0 128.1 28.2" role="img" aria-label="Aeverion">
-    <use href="#av-logo" />
-  </svg>
+  <span className="lg" role="img" aria-label="Aeverion">
+    <img className="lg-l" src="/assets/img/aeverion-logo-light.png" alt="" width="900" height="304" />
+    <img className="lg-d" src="/assets/img/aeverion-logo-dark.png" alt="" width="900" height="304" />
+  </span>
 );
 
 export default function Header() {

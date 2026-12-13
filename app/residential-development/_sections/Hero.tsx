@@ -18,7 +18,7 @@ export default function Hero() {
         <div className="crumb">
           <Link href="/">Home</Link> / <Link href="/what-we-do">Services</Link> / Residential Development
         </div>
-        <h1>From Design to Delivery.</h1>
+        <h1>From Design to Delivery</h1>
       </div>
     </header>
   );

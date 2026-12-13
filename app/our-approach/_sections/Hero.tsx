@@ -8,7 +8,7 @@ export default function Hero() {
         className="photo"
         style={
           {
-            '--img': "url('/assets/img/approach_home.jpeg')",
+            '--img': "url('/assets/img/approach_home.avif')",
           } as CSSProperties
         }
         aria-hidden="true"
@@ -19,7 +19,7 @@ export default function Hero() {
           <Link href="/">Home</Link> / Our Approach
         </div>
         <h1>Ideas for a changing real estate landscape.</h1>
-        <p className="lead">Thoughtful observations. Practical questions. Different perspectives.</p>
+        <p className="lead">Thoughtful observations. Practical questions. Different perspectives</p>
       </div>
     </header>
   );

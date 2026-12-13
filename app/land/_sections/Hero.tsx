@@ -19,7 +19,7 @@ export default function Hero() {
           <Link href="/">Home</Link> / <Link href="/what-we-do">Services</Link> / Land
         </div>
         <h1>Where opportunity begins.</h1>
-        <p className="lead">Land carries value. Understanding its possibilities creates opportunity.</p>
+        <p className="lead">Land carries value. Understanding its possibilities creates opportunity</p>
       </div>
     </header>
   );

@@ -99,3 +99,22 @@
 .s.w.gl .cyc .poss li.on, .s.w.gl .cyc p.strong.on { color: var(--ink); }
 .s.w.gl .cyc .poss li, .s.w.gl .cyc p.strong { opacity: 0.55; }
 .s.w.gl .cyc .poss li.on, .s.w.gl .cyc p.strong.on { opacity: 1; }
+
+/* ---- Logo (light + dark PNG): sizes and switching ---- */
+.logo .lg { display: block; line-height: 0; }
+.logo .lg img { display: block; width: auto; max-width: none; }
+
+/* only one version visible at a time */
+.logo .lg img.lg-d { display: none; }
+.hd.solid .logo .lg img.lg-l,
+.mp .logo .lg img.lg-l { display: none; }
+.hd.solid .logo .lg img.lg-d,
+.mp .logo .lg img.lg-d { display: block; }
+
+/* sizes */
+.hd .logo .lg img { height: 42px; }
+.mp .logo .lg img { height: 42x; }
+.ft .logo .lg img { height: 54px; }
+@media (min-width: 900px) {
+  .hd .logo .lg img { height: 54px; }
+}

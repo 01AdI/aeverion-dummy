@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import { pageMeta } from '@/lib/seo';
 import Hero from './_sections/Hero';
 import OpportunityLayers from './_sections/OpportunityLayers';
-import WhereWeParticipate from './_sections/WhereWeParticipate';
 import ConnectedPerspective from './_sections/ConnectedPerspective';
 import DesignToDelivery from './_sections/DesignToDelivery';
 import ExpertiseAndIntegration from './_sections/ExpertiseAndIntegration';
@@ -20,7 +19,6 @@ export default function Page() {
     <>
       <Hero />
       <OpportunityLayers />
-      <WhereWeParticipate />
       <ConnectedPerspective />
       <DesignToDelivery />
       <ExpertiseAndIntegration />

@@ -5,7 +5,7 @@ export default function Hero() {
   return (
     <header className="hero">
       <div className="photo" aria-hidden="true">
-        <img src="assets/img/home_hero.jpeg" alt="" fetchPriority="high" decoding="async" />
+        <img src="assets/img/home_hero.avif" alt="" fetchPriority="high" decoding="async" />
       </div>
       <div className="shade2" />
       <svg className="arc" viewBox="0 0 390 320" preserveAspectRatio="none" aria-hidden="true">
@@ -65,7 +65,7 @@ export default function Hero() {
         <div className="hl">
           <p>
             Aeverion brings together strategic perspective, market intelligence and integrated capabilities across the real estate value
-            chain.
+            chain
           </p>
         </div>
         <div className="btns hb">

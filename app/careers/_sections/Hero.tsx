@@ -13,7 +13,7 @@ export default function Hero() {
         <div className="crumb">
           <Link href="/">Home</Link> / Careers
         </div>
-        <h1>Build the next chapter of real estate with us.</h1>
+        <h1>Build the next chapter of real estate with us</h1>
         <p className="lead">
           We are always glad to meet thoughtful people who care about markets, development and the decisions that shape them.
         </p>

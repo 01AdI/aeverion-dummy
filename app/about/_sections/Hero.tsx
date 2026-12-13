@@ -8,7 +8,7 @@ export default function Hero() {
         className="photo alt"
         style={
           {
-            '--img': "url('/assets/img/about-home4.jpeg')",
+            '--img': "url('/assets/img/about-home.avif')",
           } as CSSProperties
         }
         aria-hidden="true"
@@ -18,7 +18,7 @@ export default function Hero() {
         <div className="crumb">
           <Link href="/">Home</Link> / About Us
         </div>
-        <h1>Created around a simple observation.</h1>
+        <h1>Created around a simple observation</h1>
       </div>
     </header>
   );
