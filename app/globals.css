@@ -1,0 +1,101 @@
+/* Tailwind: theme + utilities only (no preflight reset) so the approved design CSS is untouched. */
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+/* ---- Additions beyond the approved design (Careers form) ---- */
+.fld select {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  font: 400 16px/1.5 var(--font);
+  color: var(--ink);
+  padding: 10px 0;
+  outline: none;
+  appearance: none;
+  border-radius: 0;
+}
+.fld input::placeholder { color: #7b8785; }
+.btn:disabled { opacity: 0.6; cursor: wait; }
+
+/* ---- Services: larger, readable labels over the Land / Residential photos ---- */
+.halves.svc .pcard .up {
+  font-size: clamp(20px, 2.6vw, 32px);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+  color: #fff;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.55);
+}
+.halves.svc .pcard .in > span { font-size: clamp(28px, 3vw, 40px) !important; }
+.halves.svc .pcard .shade {
+  background: linear-gradient(180deg, rgba(5, 20, 19, 0.28) 0%, rgba(5, 20, 19, 0.12) 30%, rgba(5, 20, 19, 0.9) 100%);
+}
+
+
+
+/* ---- Residential: equal-size blocks that fade in one after another (replaces the stepped "waterfall") ---- */
+.p-terr { grid-auto-rows: 1fr; }
+.p-tr { align-items: center; }
+.ws { display: grid; grid-auto-rows: 1fr; gap: 12px; }
+.ws .st:nth-child(n) { width: 100%; margin-bottom: 0; }
+
+/* One-by-one flow: each block fades in after the previous one once the group is on screen (class .go is set by lib/behavior.js) */
+@keyframes av-rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+.js .flow:not(.go) > * { opacity: 0; }
+.flow.go > * { animation: av-rise 0.9s var(--ease, ease) both; }
+.flow.go > :nth-child(2) { animation-delay: 0.45s; }
+.flow.go > :nth-child(3) { animation-delay: 0.9s; }
+.flow.go > :nth-child(4) { animation-delay: 1.35s; }
+.flow.go > :nth-child(5) { animation-delay: 1.8s; }
+.flow.go > :nth-child(6) { animation-delay: 2.25s; }
+@media (prefers-reduced-motion: reduce) {
+  .flow.go > * { animation: none; }
+}
+
+/* ---- Connect: compact enquiry cards (no numbers, no gold action line) ---- */
+.pw button { height: auto; min-height: 0; justify-content: flex-start; gap: 0; padding: 22px 20px; }
+.pw .bd span { margin-top: 8px; }
+
+/* ---- Home hero: text vertically centred, gold arc starts lower (curve shape unchanged) ---- */
+.hero { min-height: 100svh; }
+.hero > .wrap { margin-top: auto; margin-bottom: auto; }
+.hero .arc { bottom: 3%; } /* same curve as the approved design, just started lower */
+@media (max-width: 899px) {
+  .hero { min-height: clamp(580px, 80svh, 720px); }
+  .hero .arc { bottom: 3%; }
+}
+
+/* ---- About: the "alongside six groups" picture on the dark ink background ---- */
+.ink .svgv text { fill: #f5f2eb; }
+.ink .svgv path[stroke="#cfc7b4"] { stroke: rgba(245, 242, 235, 0.3); }
+.ink .svgv circle[r="38"] { fill: #122825; stroke: #c4923a; stroke-width: 1.5; }
+
+/* ---- Careers: CV file picker ---- */
+.fld input[type='file'] { padding: 8px 0; font: 400 14px/1.4 var(--font); color: var(--mut); cursor: pointer; }
+.fld input[type='file']::file-selector-button {
+  margin-right: 14px;
+  padding: 9px 16px;
+  border: 1px solid var(--gold);
+  background: transparent;
+  color: var(--ink);
+  font: 600 11px/1 var(--font);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.25s;
+}
+.fld input[type='file']::file-selector-button:hover { background: rgba(196, 146, 58, 0.14); }
+.fld .hint { display: block; margin-top: 6px; font-size: 12px; color: var(--mut); }
+
+/* ---- Home: "Opportunity is only the beginning" now sits on white ---- */
+.s.w.gl .poss li { color: var(--ink); border-color: var(--line); }
+.s.w.gl .poss li:before { background: var(--dg); }
+.s.w.gl .pv .lb text { fill: var(--ink); }
+.s.w.gl .pv .lb path { stroke: var(--dg); }
+
+/* ---- Connect: selected enquiry card, easier to read ---- */
+.pw button[aria-pressed='true'] .bd span { color: #cdd6d4; }
+.s.ink .cbtn { color: #f5f2eb; border-color: rgba(245, 242, 235, 0.4); }
+.s.w.gl .cyc .poss li.on, .s.w.gl .cyc p.strong.on { color: var(--ink); }
+.s.w.gl .cyc .poss li, .s.w.gl .cyc p.strong { opacity: 0.55; }
+.s.w.gl .cyc .poss li.on, .s.w.gl .cyc p.strong.on { opacity: 1; }
