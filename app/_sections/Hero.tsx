@@ -61,7 +61,7 @@ export default function Hero() {
         />
       </svg>
       <div className="wrap" style={{ paddingTop: '8vh' } as CSSProperties}>
-        <h1>Building value across the real estate journey.</h1>
+        <h1>Building value across the real estate journey</h1>
         <div className="hl">
           <p>
             Aeverion brings together strategic perspective, market intelligence and integrated capabilities across the real estate value
