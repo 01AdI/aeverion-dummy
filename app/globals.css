@@ -113,7 +113,7 @@
 
 /* sizes */
 .hd .logo .lg img { height: 42px; }
-.mp .logo .lg img { height: 42x; }
+.mp .logo .lg img { height: 42px; }
 .ft .logo .lg img { height: 54px; }
 @media (min-width: 900px) {
   .hd .logo .lg img { height: 54px; }
